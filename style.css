@@ -1,0 +1,257 @@
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+html{
+scroll-behavior: smooth;
+}
+header{
+background:#111;
+color:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+
+nav a{
+color:white;
+margin:0 10px;
+text-decoration:none;
+}
+
+
+.hero{
+text-align:center;
+padding:80px;
+background:orange;
+color:white;
+}
+
+
+.hero button{
+padding:10px 20px;
+border:none;
+background:black;
+color:white;
+cursor:pointer;
+}
+
+
+#teams{
+padding:40px;
+text-align:center;
+}
+
+
+.team-container{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+
+.team{
+background:white;
+padding:20px;
+width:200px;
+box-shadow:0 0 5px gray;
+}
+
+
+#schedule{
+padding:40px;
+text-align:center;
+}
+
+
+table{
+margin:auto;
+border-collapse:collapse;
+}
+
+
+table, th, td{
+border:1px solid black;
+padding:10px;
+}
+
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+.stats-section{
+padding:40px;
+background:#f5f5f5;
+}
+
+.subtitle{
+color:gray;
+margin-bottom:25px;
+}
+
+.stats-container{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.stat-card{
+background:white;
+padding:20px;
+border-radius:10px;
+width:280px;
+box-shadow:0 0 5px rgba(0,0,0,0.2);
+}
+
+.stat-card h3{
+margin-bottom:15px;
+}
+
+.player{
+display:flex;
+justify-content:space-between;
+padding:8px 0;
+border-bottom:1px solid #eee;
+}
+
+
+
+.schedule{
+padding:40px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+border-radius:8px;
+overflow:hidden;
+}
+
+thead{
+background:#1c1f3b;
+color:white;
+}
+
+th,td{
+padding:14px;
+text-align:left;
+border-bottom:1px solid #eee;
+}
+
+
+
+.completed{
+background:#e5e5e5;
+padding:5px 10px;
+border-radius:12px;
+font-size:12px;
+}
+
+.live{
+background:#ffdede;
+color:red;
+padding:5px 10px;
+border-radius:12px;
+font-size:12px;
+}
+
+.upcoming{
+background:#fff4cc;
+padding:5px 10px;
+border-radius:12px;
+font-size:12px;
+}
+.team-container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+.team{
+height:160px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background-size:contain;
+background-repeat:no-repeat;
+background-position:center;
+background-color:white;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+/* Background Images*/
+
+.telugu{
+background-image: url("telugu.png");
+}
+
+.bulls{
+background-image: url("bulls.png");
+}
+
+.pirates{
+background-image: url("pirates.png");
+}
+
+.panthers{
+background-image: url("panthers.png");
+}
+
+.delhi{
+background-image: url("delhi.png");
+}
+
+.puneri{
+background-image: url("puneri.png");
+}
+
+.mumba{
+background-image: url("mumba.png");
+}
+
+.bengal{
+background-image: url("bengal.png");
+}
+.team{
+position: relative;
+height:160px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background-size:cover;
+background-position:center;
+color:white;
+font-weight:bold;
+text-align:center;
+}
+
+/* overlay */
+.team::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.55);
+}
+
+/* bring text above overlay */
+.team h3,
+.team p{
+position:relative;
+z-index:1;
+}
